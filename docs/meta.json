@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T23:34:55.880568+00:00",
-  "asOf": "2026-12-23",
+  "generatedAt": "2026-12-27T21:31:30.699320+00:00",
+  "asOf": "2026-12-28",
   "year": 2026,
-  "totalCount": 799,
+  "totalCount": 800,
   "lawEvents": 513,
-  "admrulEvents": 279,
+  "admrulEvents": 280,
   "ordinEvents": 7,
   "universe": {
-    "openapiCurrent": 3036,
-    "openapiFuture": 6192,
-    "openapiUpcoming": 30
+    "openapiCurrent": 3039,
+    "openapiFuture": 6210,
+    "openapiUpcoming": 23
   },
   "universePrev": {
-    "openapiCurrent": 3034,
-    "openapiFuture": 6174,
-    "openapiUpcoming": 31,
-    "asOf": "2026-12-21"
+    "openapiCurrent": 3036,
+    "openapiFuture": 6192,
+    "openapiUpcoming": 30,
+    "asOf": "2026-12-23"
   },
   "baseLaws": 254,
   "admrulLaws": 687,
