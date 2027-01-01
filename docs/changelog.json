@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "type": "yearRollover",
+      "checkedAt": "2027-01-01T22:12:04.148058+00:00",
+      "asOf": "2027-01-02",
+      "previousCheckedAt": "2026-12-27T21:31:30.699320+00:00",
+      "fromYear": 2026,
+      "toYear": 2027,
+      "totalBefore": 800,
+      "totalAfter": 126,
+      "universeBefore": {
+        "openapiCurrent": 3039,
+        "openapiFuture": 6210,
+        "openapiUpcoming": 23
+      },
+      "universeAfter": {
+        "openapiCurrent": 343,
+        "openapiFuture": 1002,
+        "openapiUpcoming": 593
+      },
+      "archive": "archive/2026/",
+      "added": [],
+      "removed": [],
+      "nowInForce": []
+    },
+    {
       "checkedAt": "2026-12-27T21:31:30.699320+00:00",
       "asOf": "2026-12-28",
       "previousCheckedAt": "2026-12-22T23:34:55.880568+00:00",
@@ -16618,5 +16642,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T21:31:30.699320+00:00"
+  "updatedAt": "2027-01-01T22:12:04.148058+00:00"
 }
