@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2027-01-02T13:29:40.470396+00:00",
+  "asOf": "2027-01-02",
+  "year": 2027,
+  "totalCount": 1036,
+  "lawEvents": 845,
+  "admrulEvents": 191,
+  "ordinEvents": 0,
+  "universe": {
+    "openapiCurrent": 343,
+    "openapiFuture": 1002,
+    "openapiUpcoming": 593
+  },
+  "universePrev": {
+    "openapiCurrent": 3039,
+    "openapiFuture": 6210,
+    "openapiUpcoming": 23,
+    "asOf": "2026-12-28"
+  },
+  "baseLaws": 4876,
+  "admrulLaws": 12090,
+  "ordinLaws": 0,
+  "upcomingNext": 0,
+  "archives": [
+    "2026"
+  ]
+}
